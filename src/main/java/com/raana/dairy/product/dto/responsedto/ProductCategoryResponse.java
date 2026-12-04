@@ -1,5 +1,5 @@
 
-package com.raana.dairy.product.dto;
+package com.raana.dairy.product.dto.responsedto;
 
 import java.time.OffsetDateTime;
 import java.util.UUID;

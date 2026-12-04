@@ -1,8 +1,8 @@
 
 package com.raana.dairy.product.controller;
 
-import com.raana.dairy.product.dto.ProductCategoryRequest;
-import com.raana.dairy.product.dto.ProductCategoryResponse;
+import com.raana.dairy.product.dto.requestdto.ProductCategoryRequest;
+import com.raana.dairy.product.dto.responsedto.ProductCategoryResponse;
 import com.raana.dairy.product.service.ProductCategoryService;
 
 import jakarta.validation.Valid;

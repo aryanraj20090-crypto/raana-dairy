@@ -1,5 +1,5 @@
 
-package com.raana.dairy.product.dto;
+package com.raana.dairy.product.dto.requestdto;
 
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Size;
